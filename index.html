@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AI Medication</title>
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --accent: #0F6CBD;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 12px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    .notice {
+      background: #F0F7FF;
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 28px 0 8px;
+      font-size: 1.2rem;
+      color: #0F172A;
+    }
+    p { margin: 0 0 14px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy</h1>
+    <div class="meta">
+      <strong>App:</strong> AI Medication (<code>com.welltrue.aiMedicationApp</code>) &nbsp;·&nbsp;
+      <strong>Effective Date:</strong> December 13, 2026
+    </div>
+
+    <div class="notice">
+      <strong>Important Medical Disclaimer:</strong> AI Medication is a personal and family medication organizer and reminder tool. It is <strong>not</strong> a medical device and does not provide medical diagnosis, clinical risk scoring, or treatment advice. Always consult a licensed physician or pharmacist before starting, stopping, or changing any medication.
+    </div>
+
+    <h2>1. What this app is</h2>
+    <p>
+      AI Medication helps you and the people you care for keep track of medicines, schedules, and doses. It is not a medical device and does not give medical advice. Reminders, photo recognition, and safety checks can be wrong or late. Always follow your doctor or pharmacist.
+    </p>
+
+    <h2>2. What we collect</h2>
+    <p>
+      Your account (name, email, optional phone number, and your password stored only as a one-way cryptographic hash). The people you manage and the health details you choose to add, such as allergies, conditions, liver and kidney status, pregnancy, and weight. Medicines, prescriptions, schedules, and every dose recorded. Photos of medicine packages or paper leaflets you take for recognition. Paired medicine box details. Push notification device tokens (Apple Push Notification service / Firebase Cloud Messaging) if you enable caregiver missed-dose alerts. Standard server security logs. We treat all health-related entries as sensitive health data.
+    </p>
+
+    <h2>3. What stays on your phone</h2>
+    <p>
+      Your sign-in session and local settings. Dose reminders are scheduled locally on the phone itself and include the patient and medicine names (you can hide names on the lock screen in <em>Settings → Notifications</em>). Local reminders and cached snapshots are removed when you sign out. There are no third-party advertising SDKs or cross-app tracking tools in this app, and we do not track you across other apps or websites.
+    </p>
+
+    <h2>4. AI processing and official drug label checks</h2>
+    <p>
+      When you recognize a medicine from a photo, the photo is transmitted over HTTPS to our cloud backend and processed via Google Gemini, or automatically via DeepSeek as a failover provider if Gemini is unavailable. A drug label safety check compares your medicine list and relevant health details (without sending the patient's name or your contact details) against official U.S. FDA (openFDA / RxNorm) or verified regulatory package insert records and highlights verbatim label excerpts. AI-assisted outputs are clearly marked and require your confirmation before saving. You can always enter a medicine manually or scan its barcode instead.
+    </p>
+
+    <h2>5. Who sees your data</h2>
+    <p>
+      The members you explicitly invite into your family care group, scoped by role (for example, a viewer has read-only access). Our cloud infrastructure and AI processing providers, strictly to operate the service on your behalf. Public authorities, only when required by applicable law. <strong>We never sell your personal or health data, never use it for advertising, and never use your personal health records to train public AI models.</strong>
+    </p>
+
+    <h2>6. Data retention and deletion</h2>
+    <p>
+      Medicine photos are retained until 30 days after the medicine is archived or deleted. Unconfirmed recognition draft photos expire after 30 days. Deleting a patient profile or deleting your account in <em>Settings → Delete account</em> starts a 30-day recovery window (during which you can restore the account if deleted by mistake), after which your account and any care group solely owned by you are permanently purged from active databases. Encrypted disaster-recovery database backups are rotated and expire within 14 days.
+    </p>
+
+    <h2>7. Your choices and privacy rights</h2>
+    <p>
+      You can view, edit, export (JSON export in <em>Settings</em>), or delete your information directly in the app at any time. You can turn off reminders or hide medication names on lock-screen notifications. You may delete your account directly inside the app via <em>Settings → Delete account</em> without contacting support, or email us for assistance. Residents of California, Washington, and other jurisdictions with consumer health privacy laws have additional rights to access, export, and delete their information and withdraw consent.
+    </p>
+
+    <h2>8. Children and people you manage</h2>
+    <p>
+      You must be 18 years of age or older to create an account. If you add a child or another adult to your care group, you confirm that you are legally authorized to manage their medication records (for example, as a parent, legal guardian, or authorized caregiver).
+    </p>
+
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, data export, or account deletion, please contact us at:
+      <a href="mailto:ghostyuu@icloud.com">ghostyuu@icloud.com</a>.
+    </p>
+
+    <footer>
+      <span>&copy; 2026 AI Medication. All rights reserved.</span>
+      <span><a href="./support.html">Support &amp; Help</a></span>
+    </footer>
+  </main>
+</body>
+</html>
